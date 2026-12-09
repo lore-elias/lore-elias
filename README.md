@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Leonor Elias</h1>
-<h3 align="center">🔬 Computational Biologist | 🧬 Data Enthusiast | 🌍 From Portugal</h3>
+<h3 align="center">🔬 Computational Biologist | 🧬 Data Analyst | 🌍 From Portugal</h3>
 
 
 <p align="center">
