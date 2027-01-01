@@ -44,7 +44,9 @@ I enjoy learning new tools, exploring scientific datasets, and building practica
 ## Technical Toolkit
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,r,linux,bash,docker" alt="Technical tools"/>
+  <img src="https://skillicons.dev/icons?i=python,r,linux,bash,docker" alt="Programming and tools"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg" width="48" alt="Power BI"/>
+  <img src="https://raw.githubusercontent.com/nextflow-io/nextflow/master/docs/assets/nextflow-icon.png" width="48" alt="Nextflow"/>
 </p>
 
 ### Bioinformatic & Scientific Tools
